@@ -1,0 +1,1 @@
+python -m pyinstaller --onefile --windowed --icon=icon.png pathum.py
